@@ -1,0 +1,14 @@
+.mainDivAgent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.mainDivAgent img {
+    display: flex;
+    position: absolute;
+    max-width: 100px;
+    max-height: 100px;
+}
